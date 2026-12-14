@@ -1,6 +1,5 @@
 
-# Broken Friendship: I Still Want to Send You a Message
-
+# Initial idea
 **Hypercinema Final Project**
 
 ## 1. What elements have you gathered that you would like to share? Why? What is interesting about these elements to you?
