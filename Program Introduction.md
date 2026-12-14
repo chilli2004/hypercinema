@@ -8,6 +8,6 @@ As the story unfolds, players are confronted with a question: when a friendship 
 
 This project explores nostalgia, misunderstandings, emotional attachment, and the difficulty of saying goodbye through digital storytelling and interaction.
 
-## Even if the message will never be delivered, I still want to send it.
+Even if the message will never be delivered, I still want to send it.
 
 [Play with it](https://www.youtube.com/watch?v=vXiLiu2pwt4)
