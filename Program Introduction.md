@@ -10,4 +10,4 @@ This project explores nostalgia, misunderstandings, emotional attachment, and th
 
 Even if the message will never be delivered, I still want to send it.
 
-[Play with it](https://www.youtube.com/watch?v=vXiLiu2pwt4](https://broken-friendship-en.vercel.app/)
+[Play with it](https://broken-friendship-en.vercel.app/)
